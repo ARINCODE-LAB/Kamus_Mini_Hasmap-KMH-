@@ -23,14 +23,12 @@ Aplikasi desktop kamus digital sederhana berbasis **Java Swing** yang mengimplem
 ## Tangkapan Layar (Screenshots)
 
 ### 1. Tampilan Awal Aplikasi
-![Tampilan Utama Kamus Mini](<img width="403" height="479" alt="tampilan utama kamus mini" src="https://github.com/user-attachments/assets/e6d66dfb-388a-46d3-904b-227f4ac52bb3" />
-)
 
 ### 2. Hasil Terjemahan Kata Ditemukan
-![Hasil Terjemahan](<img width="401" height="479" alt="WhatsApp Image 2026-12-07 at 21 36 23" src="https://github.com/user-attachments/assets/c74956d0-9ce8-4b24-be2a-227032bfde46" />
-)
+
 
 ### 3. Peringatan *Exception* (Kata Tidak Ada di Kamus)
-![Peringatan Kata Tidak Ditemukan](<img width="402" height="478" alt="WhatsApp Image 2026-12-07 at 21 37 47" src="https://github.com/user-attachments/assets/1b9c54bd-08fc-443d-9ddf-e0ccad50f472" />)
+<img width="402" height="478" alt="tampilan peringatan" src="https://github.com/user-attachments/assets/74550a2c-178a-4c74-9c8f-09f341c36855" />
+
 
 ---
