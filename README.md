@@ -36,9 +36,10 @@ Aplikasi desktop kamus digital sederhana berbasis **Java Swing** yang mengimplem
 ## Cara Menjalankan Program
 
 1. Pastikan **Java Development Kit (JDK)** sudah terinstal di komputer Anda.
-2. Buka proyek menggunakan IDE (seperti IntelliJ IDEA) atau buka terminal di direktori tempat file `KamusMini.java` disimpan.
-3. Kompilasi dan jalankan program dengan perintah berikut:
+2. *Clone* repositori ini atau buka proyek menggunakan IDE seperti **IntelliJ IDEA**, lalu jalankan file `KamusMini.java`.
+3. Jika menjalankan melalui terminal dari folder utama proyek, masuk ke folder `src` terlebih dahulu lalu kompilasi dan jalankan program:
    ```bash
+   cd src
    javac KamusMini.java
    java KamusMini
 
