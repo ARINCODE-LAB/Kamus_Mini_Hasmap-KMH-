@@ -23,7 +23,7 @@ Aplikasi desktop kamus digital sederhana berbasis **Java Swing** yang mengimplem
 ## Tangkapan Layar (Screenshots)
 
 ### 1. Tampilan Awal Aplikasi
-![Tampilan Utama Kamus Mini](<img width="403" height="479" alt="WhatsApp Image 2026-12-07 at 21 36 02" src="https://github.com/user-attachments/assets/50302054-2022-495a-b484-7a80cc17485b" />
+![Tampilan Utama Kamus Mini](<img width="403" height="479" alt="tampilan utama kamus mini" src="https://github.com/user-attachments/assets/e6d66dfb-388a-46d3-904b-227f4ac52bb3" />
 )
 
 ### 2. Hasil Terjemahan Kata Ditemukan
