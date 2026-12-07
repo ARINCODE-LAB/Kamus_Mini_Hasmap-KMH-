@@ -5,9 +5,9 @@ Aplikasi desktop kamus digital sederhana berbasis **Java Swing** yang mengimplem
 ---
 
 ## ==============Anggota Kelompok==============
-1.MUHAMMAD ARIF NURDIN (202510370110190)
+1. MUHAMMAD ARIF NURDIN (202510370110190)
 
-2.Triaji Bagus Yudha Sakti (202510370110164)
+2. Triaji Bagus Yudha Sakti (202510370110164)
 
 ---
 
